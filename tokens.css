@@ -1,0 +1,114 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2rem, 3.6vw + 0.5rem, 3.5rem);
+  --text-display: clamp(2.5rem, 4.6vw + 0.75rem, 4.75rem);
+  --text-section: clamp(1.85rem, 2.2vw + 0.85rem, 3rem);
+  --text-title: clamp(1.2rem, 0.7vw + 0.85rem, 1.5rem);
+  --text-lead: clamp(1.0625rem, 0.35vw + 0.95rem, 1.3rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 200ms; --dur-long: 280ms;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 96px; --section-gap: 128px; --section-gap-l: 160px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* Typography */
+  --font-display: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Newsreader", ui-serif, Georgia, serif;
+  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
+  --body-weight: 400;
+  --display-weight: 600;
+  --tracking-display: -0.02em;
+
+  /* Geometry (Zero Boxed Cards, Zero Drop Shadows) */
+  --radius-card: 0;
+  --radius-pill: 2px;
+  --rule-hair: 1px;
+  --rule-bar: 2px;
+  --shadow-card: none;
+}
+
+:root,
+[data-theme="technical"] {
+  color-scheme: light;
+  --color-error: oklch(46% 0.18 27); --color-success: oklch(42% 0.12 150);
+
+  /* Almanac Light Stock (Hue 245 Slate + Hue 350 Chart Crimson) */
+  --color-paper: oklch(87% 0.012 245);
+  --color-paper-2: oklch(83% 0.012 245);
+  --color-paper-3: oklch(79% 0.012 245);
+  --color-sheet: oklch(95% 0.007 245);
+  --color-ink: oklch(16% 0.020 245);
+  --color-ink-2: oklch(24% 0.018 245);
+  --color-muted: oklch(38% 0.016 245);
+  --color-rule: oklch(74% 0.013 240);
+  --color-rule-2: oklch(30% 0.018 240);
+  --color-control-border: oklch(46% 0.015 240);
+  --color-accent: oklch(45% 0.180 350);
+  --color-accent-2: oklch(37% 0.150 350);
+  --color-accent-ink: oklch(97% 0.006 245);
+  --color-accent-tint: oklch(45% 0.180 350 / 0.10);
+  --color-focus: oklch(46% 0.190 350);
+
+  /* Featured Band (Option A: Tonal Archival Slate — Theme-Reactive) */
+  --color-band-ink: oklch(81% 0.018 245);
+  --color-band-sheet: oklch(86% 0.015 245);
+  --color-band-text: oklch(16% 0.020 245);
+  --color-band-muted: oklch(35% 0.018 245);
+  --color-band-rule: oklch(68% 0.016 245);
+  --color-band-control-border: oklch(45% 0.018 245);
+  --color-band-accent: oklch(42% 0.170 350);
+
+  /* Semantic Metadata Chips */
+  --color-tag-bg: oklch(88% 0.011 245);
+  --color-tag-ink: oklch(22% 0.018 245);
+
+  /* Institutional Raster Logos Plate (Theme-Reactive + Crisp Emblem Pad in Dark Mode) */
+  --color-plate-bg: oklch(81% 0.018 245);
+  --color-plate-ink: oklch(16% 0.020 245);
+  --color-plate-muted: oklch(35% 0.018 245);
+  --color-logo-pad: oklch(95% 0.007 245);
+
+  /* Print */
+  --color-print-ink: oklch(14% 0.015 245);
+  --color-print-bg: oklch(98% 0.004 245);
+  --color-print-rule: oklch(70% 0.010 245);
+}
+
+/* Almanac Dark Mode Parity (Re-derived per Hallmark dark-mode.md — same hues 245 & 350) */
+[data-theme="dark"],
+[data-theme="cosmic"] {
+  color-scheme: dark;
+  --color-error: oklch(70% 0.16 27); --color-success: oklch(72% 0.13 150);
+  --color-paper: oklch(15% 0.015 245);
+  --color-paper-2: oklch(18.5% 0.015 245);
+  --color-paper-3: oklch(22% 0.015 245);
+  --color-sheet: oklch(20.5% 0.014 245);
+  --color-ink: oklch(94% 0.008 245);
+  --color-ink-2: oklch(86% 0.010 245);
+  --color-muted: oklch(70% 0.014 245);
+  --color-rule: oklch(31% 0.015 240);
+  --color-rule-2: oklch(68% 0.014 240);
+  --color-control-border: oklch(56% 0.014 240);
+  --color-accent: oklch(65% 0.150 350);
+  --color-accent-2: oklch(73% 0.140 350);
+  --color-accent-ink: oklch(14% 0.020 245);
+  --color-accent-tint: oklch(65% 0.150 350 / 0.14);
+  --color-focus: oklch(70% 0.150 350);
+
+  --color-band-ink: oklch(11% 0.015 245);
+  --color-band-sheet: oklch(16% 0.015 245);
+  --color-band-text: oklch(94% 0.008 245);
+  --color-band-muted: oklch(72% 0.012 245);
+  --color-band-rule: oklch(28% 0.014 240);
+  --color-band-control-border: oklch(54% 0.014 240);
+  --color-band-accent: oklch(70% 0.145 350);
+
+  --color-plate-bg: oklch(11% 0.015 245);
+  --color-plate-ink: oklch(94% 0.008 245);
+  --color-plate-muted: oklch(72% 0.012 245);
+  --color-logo-pad: oklch(95% 0.007 245);
+
+  --color-tag-bg: oklch(25% 0.015 245);
+  --color-tag-ink: oklch(90% 0.008 245);
+  --body-weight: 400;
+}
